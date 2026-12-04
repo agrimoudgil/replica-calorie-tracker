@@ -12,5 +12,5 @@ export const SITE = {
   /** When the privacy policy last changed (shown on the page). */
   privacyUpdated: "27 November 2026",
   /** When the WhatsApp-link wording was added to both pages; shown instead while WHATSAPP_LINK is on. Set it to the switch-on day. */
-  whatsappLinkTextAdded: "27 November 2026",
+  whatsappLinkTextAdded: "4 December 2026",
 } as const;
